@@ -1,0 +1,53 @@
+site_name: "Snablo — Architecture Docs"
+site_description: "Arc42 architecture documentation for Snablo"
+
+# Repo layout
+docs_dir: docs
+site_dir: site
+use_directory_urls: true
+
+nav:
+  - Home: 00_index.md
+  - 1. Introduction and Goals: 01_introduction_and_goals.md
+  - 2. Architecture Constraints: 02_architecture_constraints.md
+  - 3. Context and Scope: 03_context_and_scope.md
+  - 4. Solution Strategy: 04_solution_strategy.md
+  - 5. Building Block View: 05_building_block_view.md
+  - 6. Runtime View: 06_runtime_view.md
+  - 7. Deployment View: 07_deployment_view.md
+  - 8. Crosscutting Concepts: 08_crosscutting_concepts.md
+  - 9. Architecture Decisions: 09_architecture_decisions.md
+  - 10. Quality Requirements: 10_quality_requirements.md
+  - 11. Risks and Technical Debt: 11_risks_and_technical_debt.md
+  - 12. Glossary: 12_glossary.md
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
+  - footnotes
+  - def_list
+  - attr_list
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+plugins:
+  - search
+  - panzoom:
+      key: "none"
