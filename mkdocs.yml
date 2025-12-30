@@ -20,6 +20,7 @@ nav:
   - 10. Quality Requirements: 10_quality_requirements.md
   - 11. Risks and Technical Debt: 11_risks_and_technical_debt.md
   - 12. Glossary: 12_glossary.md
+  - 13. Entity Models: 13_entity_models.md
 
 theme:
   name: material
