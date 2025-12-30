@@ -1,42 +1,74 @@
-# Snablo docs (MkDocs)
+# Snablo — Architecture Documentation
 
-This repo contains the architecture docs under `docs/`.
+![Status](https://img.shields.io/badge/status-draft-yellow)
+![Template](https://img.shields.io/badge/template-arc42-green)
+![Built with MkDocs](https://img.shields.io/badge/built%20with-MkDocs-blue)
 
-## Local setup
+Comprehensive arc42 architecture documentation for the Snablo platform.
 
-Create/activate a virtualenv (recommended), then install deps:
+## 📁 Project Structure
+
+```
+docs/
+├── pages/           # Markdown source files (arc42 sections)
+├── site/            # Generated static site (do not edit)
+├── mkdocs.yml       # MkDocs configuration
+└── requirements.txt # Python dependencies
+```
+
+## 🚀 Quick Start
+
+### Prerequisites
+
+- Python 3.8+
+- pip
+
+### Local Setup
 
 ```bash
+# Create and activate virtual environment
 python3 -m venv .venv
 source .venv/bin/activate
+
+# Install dependencies
 pip install -r requirements.txt
 ```
 
-## Serve locally
+### Serve Locally
 
 ```bash
 mkdocs serve
 ```
 
-Then open the URL printed by MkDocs (typically `http://127.0.0.1:8000/`).
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser.
 
-## Build static site
+### Build Static Site
 
 ```bash
 mkdocs build --strict
 ```
 
-Output goes to `site/`.
+Output is generated in the `site/` directory.
 
-## Mermaid diagrams
+## 📊 Mermaid Diagrams
 
-Docs use fenced code blocks like:
+The documentation supports Mermaid diagrams using fenced code blocks:
 
-```text
+````text
 ```mermaid
 flowchart LR
   A --> B
 ```
-```
+````
 
-MkDocs renders these via `pymdownx.superfences` (configured in `mkdocs.yml`) and the Material theme’s Mermaid support.
+Diagrams are rendered via `pymdownx.superfences` and the Material theme's Mermaid support.
+
+## 🤝 Contributing
+
+1. Edit files in `pages/`
+2. Preview changes with `mkdocs serve`
+3. Submit a pull request
+
+---
+
+*Built with [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)*

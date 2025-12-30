@@ -1,0 +1,4 @@
+# Ignore PyCharm project settings
+.idea/
+.venv/
+site/
